@@ -1,0 +1,21 @@
+Sensor38 Rev A
+
+Finished board: 38 mm square, 1.6 mm FR-4.
+JLCPCB stackup: JLC04161H-7628, 1 oz outer copper, 0.5 oz inner copper.
+L1 = top signal and RF. L2 = GND reference. L3 = 3V3. L4 = bottom signal and thermal contact.
+Controlled impedance: 90 ohms differential, L1 referenced to L2, 0.265 mm drawn trace width
+and 0.180 mm edge-to-edge gap on the coupled runs. Pad and resistor breakouts vary locally.
+Confirm the impedance target against the selected stackup in the fabrication order.
+Finish: ENIG. The 6 mm square bottom sensor contact uses an explicit mask opening with no paste.
+The two 0.15 mm thermal vias are adjacent to the TMP117 solder paddle.
+The internal 1.5 mm thermal isolation slot is routed and unplated.
+The four 3.2 mm mounting holes and the USB shield slots are plated.
+Gerbers, drills and assembly positions share the bottom-left board origin.
+Double-sided assembly. Verify pin-1 orientation in the assembler's placement preview.
+
+Stackup reference
+https://jlcpcb.com/impedance
+
+Component placement orientations checked against JLCEDA/EasyEDA Official Library footprint data.
+https://lceda.cn/
+https://easyeda.com/

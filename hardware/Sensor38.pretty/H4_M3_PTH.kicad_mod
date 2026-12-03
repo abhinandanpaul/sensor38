@@ -1,0 +1,1 @@
+(footprint "H4_M3_PTH" (version 20241229) (generator pcbnew) (layer "F.Cu") (attr exclude_from_pos_files exclude_from_bom) (fp_circle (center 0 0) (end 2.37 0) (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd")) (pad "1" thru_hole circle (at 0 0) (size 4.25 4.25) (drill 3.2) (layers "*.Cu" "*.Mask")))
